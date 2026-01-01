@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] No Longer Allowed in Another World S01E12 1080p x265 10bit WEB-DL Multi Audio ESub
+
+Language: eng
+Title: English [Full]
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/9d37f05b6b1c2e51_eng_0.ass
+Filename: 9d37f05b6b1c2e51_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English [Forced]
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/cde3716a5f9f676e_eng_1.ass
+Filename: cde3716a5f9f676e_eng_1.ass
+
+--------------------------------------------------------------------------------
+

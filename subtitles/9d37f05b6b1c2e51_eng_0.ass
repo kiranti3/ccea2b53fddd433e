@@ -1,0 +1,405 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Show Title,Times New Roman,25,&H00000000,&H0000FFFF,&HFFFFFFFF,&H00EFE8D1,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0035,0030,0
+Style: Ep Title,Georgia,18,&H14EEFDFF,&H008B3081,&H287688B3,&H8D2552C4,-1,0,0,0,95,100,0,0,1,1,1,2,0020,0290,0019,0
+Style: Eyecatch-No,Times New Roman,26,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,-1,0,0,0,95,100,0,0,1,2,0,8,0030,0030,0030,0
+Style: Eyecatch-small,Times New Roman,18,&H0004141A,&H008B3081,&H00C0D1D5,&H20000000,0,0,0,0,95,100,0,0,1,2,0,2,0030,0030,0030,0
+Style: White-Standard,Arial,25,&H00FFFFFF,&H0000FFFF,&H30000000,&H79000000,-1,0,0,0,100,100,0,0,1,1,1,2,0020,0020,0070,0
+Style: Black-Standard,Arial,15,&H00000000,&H0000FFFF,&HADDFECE6,&H9A000000,0,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: Generic,Arial,24,&H14000000,&H008B3081,&H28FFFFFF,&H20000000,-1,0,0,0,100,100,1,0,1,2,0,8,0020,0020,0115,0
+Style: OS,Arial,18,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,8,0001,0001,0015,0
+Style: Poetry,Georgia,30,&H00313023,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,3,0030,0030,0030,1
+Style: Menu-7-BOX,Times New Roman,12,&H00292A26,&H0000FFFF,&H00FFFFFF,&H7FFFFFFF,-1,0,0,0,100,110,0,0,3,0,0,7,0024,0020,0020,0
+Style: Menu-7-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-7-words-red,Arial,14,&H003324BA,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,7,0030,0030,0030,0
+Style: Menu-8-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: Menu-9-words-white,Arial,14,&H00F8F1F2,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,9,0030,0030,0030,0
+Style: Menu-1-BOX,Times New Roman,12,&H2C382F1E,&H0000FFFF,&H2B382F1E,&H7F404040,-1,0,0,0,100,110,0,0,3,4,0,1,0020,0020,0060,0
+Style: Location-boxed,Arial,14,&H0072DEDD,&H0000FFFF,&H00292F37,&H7F404040,-1,0,0,0,100,120,0,0,3,2,0,8,0030,0030,0030,0
+Style: Location,Arial,14,&H0074D8F5,&H0000FFFF,&H002A2255,&H7F404040,-1,0,0,0,95,120,0,0,1,0,0,8,0030,0030,0030,0
+Style: River,Georgia,30,&H184C4D46,&H000000FF,&H1B8B9493,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,9,0030,0030,0030,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.98,0:00:05.06,Default,DORAN,0000,0000,0000,,Heave!
+Dialogue: 0,0:00:08.57,0:00:10.86,Default,SOLDIER A,0000,0000,0000,,Enemy forces are retreating!
+Dialogue: 0,0:00:10.86,0:00:12.90,Default,SOLDIER B,0000,0000,0000,,Victory is ours!
+Dialogue: 0,0:00:13.32,0:00:14.63,Default,DORAN,0000,0000,0000,,Not yet!
+Dialogue: 0,0:00:14.63,0:00:18.41,Default,DORAN,0000,0000,0000,,It's not a victory unless Wolff \Nand the others are all right!
+Dialogue: 0,0:00:30.92,0:00:32.28,Default,MILLER,0000,0000,0000,,Your Holiness.
+Dialogue: 0,0:00:32.28,0:00:37.59,Default,MILLER,0000,0000,0000,,We've confirmed that the Other Worlder \Nhas been sent away from Samstag.
+Dialogue: 0,0:00:38.30,0:00:43.23,Default,MILLER,0000,0000,0000,,We can assume it was by the power \Ndescribed in Ysha's report.
+Dialogue: 0,0:00:44.39,0:00:46.12,Default,POPE,0000,0000,0000,,Marvelous.
+Dialogue: 0,0:00:46.77,0:00:50.52,Default,POPE,0000,0000,0000,,Truly, he is the one I've been waiting for:
+Dialogue: 0,0:00:51.07,0:00:53.78,Default,POPE,0000,0000,0000,,this world's savior.
+Dialogue: 0,0:01:00.45,0:01:02.79,Default,WOLFF,0000,0000,0000,,Good work, everyone.
+Dialogue: 0,0:01:03.50,0:01:05.58,Default,WOLFF,0000,0000,0000,,Let's return to Gelb Castle.
+Dialogue: 0,0:01:06.21,0:01:09.75,Default,TAMA,0000,0000,0000,,Someone who didn't do \Nanything is taking charge.
+Dialogue: 0,0:01:09.75,0:01:13.59,Default,ANNETTE,0000,0000,0000,,Hush! Don't say that about the poor man, Tama.
+Dialogue: 0,0:01:13.59,0:01:17.59,Default,WOLFF,0000,0000,0000,,S-Say whatever you wish. It doesn't bother me.
+Dialogue: 0,0:01:17.59,0:01:19.95,Default,TAMA,0000,0000,0000,,Then I'll say some more.
+Dialogue: 0,0:01:19.95,0:01:21.26,Default,ANNETTE,0000,0000,0000,,Tama! Bad!
+Dialogue: 0,0:01:21.26,0:01:24.10,Default,NIR,0000,0000,0000,,Sensei, we're heading back to the castle.
+Dialogue: 0,0:01:24.98,0:01:26.27,Default,NIR,0000,0000,0000,,Sensei?
+Dialogue: 0,0:01:26.27,0:01:28.62,Default,SENSEI,0000,0000,0000,,Looks like a new guest has arrived.
+Dialogue: 0,0:01:37.16,0:01:38.63,Default,YSHA,0000,0000,0000,,You!
+Dialogue: 0,0:01:39.70,0:01:41.66,Default,YSHA,0000,0000,0000,,The Fallen Angel of Misery!
+Dialogue: 0,0:01:43.00,0:01:48.00,Show Title,,0000,0000,0000,,[ No Longer Allowed               in {\c&H263CCF&}Another{\c&H000000&} World ]
+Dialogue: 0,0:01:48.79,0:01:53.80,Default,SENGOKU,0000,0000,0000,,Following Gluttony, \NGreed has been defeated, as well.
+Dialogue: 0,0:01:55.09,0:01:56.42,Default,SENGOKU,0000,0000,0000,,Very well.
+Dialogue: 0,0:01:56.84,0:02:00.64,Default,SENGOKU,0000,0000,0000,,Then I shall put an end to \Nthis with my own hands.
+Dialogue: 0,0:02:00.64,0:02:02.64,Default,TAMA,0000,0000,0000,,This guy is strong!
+Dialogue: 0,0:02:02.64,0:02:06.10,Default,WOLFF,0000,0000,0000,,Actually, I appreciate this, Mr. Misery.
+Dialogue: 0,0:02:06.52,0:02:10.35,Default,WOLFF,0000,0000,0000,,If this had ended without an \Nopportunity for me to show off,
+Dialogue: 0,0:02:10.35,0:02:12.02,Default,WOLFF,0000,0000,0000,,my self-respect would've suffered.
+Dialogue: 0,0:02:12.02,0:02:13.98,Italics,BOTH/ID,0000,0000,0000,,So it did bother him.
+Dialogue: 0,0:02:14.27,0:02:17.49,Default,WOLFF,0000,0000,0000,,Sorry, but I'm going to tear you to pieces.
+Dialogue: 0,0:02:20.32,0:02:23.33,Default,WOLFF,0000,0000,0000,,Sturm und Drang!
+Dialogue: 0,0:02:26.91,0:02:29.00,Default,TAMA,0000,0000,0000,,It's so powerful.
+Dialogue: 0,0:02:29.71,0:02:33.75,Default,WOLFF,0000,0000,0000,,Huh? Did I do something?
+Dialogue: 0,0:02:34.46,0:02:35.50,Default,ANNETTE,0000,0000,0000,,Bishop Wolff!
+Dialogue: 0,0:02:37.67,0:02:39.47,Default,SENGOKU,0000,0000,0000,,Unfortunately...
+Dialogue: 0,0:02:40.01,0:02:42.72,Default,SENGOKU,0000,0000,0000,,magic is ineffective against my armor.
+Dialogue: 0,0:02:42.72,0:02:47.43,Default,TORU,0000,0000,0000,,Then I'll turn you into a 4WD, too!
+Dialogue: 0,0:02:52.10,0:02:55.52,Default,TAMA,0000,0000,0000,,Sorry, but I'm used to \Ndefeating Fallen Angels!
+Dialogue: 0,0:02:55.52,0:02:58.65,Default,TAMA,0000,0000,0000,,Divine Beast Feast Ultimate \NTechnique: King's Fang!
+Dialogue: 0,0:02:59.20,0:03:00.91,Default,NIR,0000,0000,0000,,All right! A direct hit!
+Dialogue: 0,0:03:02.38,0:03:06.12,Default,SENGOKU,0000,0000,0000,,Not bad. Your technique is decent...
+Dialogue: 0,0:03:06.66,0:03:10.04,Default,SENGOKU,0000,0000,0000,,but you lack experience.
+Dialogue: 0,0:03:11.17,0:03:13.54,Default,TAMA,0000,0000,0000,,No way...
+Dialogue: 0,0:03:14.21,0:03:18.13,Default,SENGOKU,0000,0000,0000,,It's a shame to have to kill you, \Nbut you leave me no choice.
+Dialogue: 0,0:03:20.92,0:03:21.72,Default,ANNETTE,0000,0000,0000,,Tama!
+Dialogue: 0,0:03:33.69,0:03:35.31,Italics,SENGOKU/ID,0000,0000,0000,,This sword...
+Dialogue: 0,0:03:40.32,0:03:42.95,Default,SENGOKU,0000,0000,0000,,Hone your skills, boy.
+Dialogue: 0,0:03:49.20,0:03:51.58,Default,NIR,0000,0000,0000,,We're saved?
+Dialogue: 0,0:03:51.58,0:03:53.33,Default,TAMA,0000,0000,0000,,Nir!
+Dialogue: 0,0:03:54.08,0:03:55.58,Default,ANNETTE,0000,0000,0000,,Nir!
+Dialogue: 0,0:03:54.92,0:03:56.42,Default,TORU,0000,0000,0000,,Boss!
+Dialogue: 0,0:03:56.42,0:04:00.30,Default,TAMA,0000,0000,0000,,That's amazing! You chased \Noff that Fallen Angel!
+Dialogue: 0,0:04:00.30,0:04:03.34,Default,NIR,0000,0000,0000,,I was just preoccupied with \Neverything going on...
+Dialogue: 0,0:04:03.63,0:04:05.64,Default,TAMA,0000,0000,0000,,You did great!
+Dialogue: 0,0:04:04.39,0:04:06.39,Default,TORU,0000,0000,0000,,You're so strong, Boss!
+Dialogue: 0,0:04:06.05,0:04:07.89,Default,TAMA,0000,0000,0000,,You've changed so much!
+Dialogue: 0,0:04:06.39,0:04:09.52,Default,TORU,0000,0000,0000,,You're the boss, Boss!
+Dialogue: 0,0:04:14.48,0:04:17.44,Default,DORAN,0000,0000,0000,,A great victory!
+Dialogue: 0,0:04:17.82,0:04:22.95,Default,DORAN,0000,0000,0000,,Drink your fill today! We're celebrating!
+Dialogue: 0,0:04:28.28,0:04:29.37,Default,YSHA,0000,0000,0000,,Honestly...
+Dialogue: 0,0:04:29.95,0:04:32.08,Default,YSHA,0000,0000,0000,,I'm no match for them.
+Dialogue: 0,0:04:33.62,0:04:35.83,Default,YSHA,0000,0000,0000,,After everything that happened,
+Dialogue: 0,0:04:36.46,0:04:41.92,Default,YSHA,0000,0000,0000,,I'm glad the Other Worlder \Nsisters got a happy ending.
+Dialogue: 0,0:04:42.59,0:04:44.68,Default,WOLFF,0000,0000,0000,,I'm not so sure they did.
+Dialogue: 0,0:04:46.84,0:04:52.27,Default,WOLFF,0000,0000,0000,,They were unhappy in their original \Nworld, but were they happy here?
+Dialogue: 0,0:04:52.85,0:04:58.44,Default,WOLFF,0000,0000,0000,,Were they not summoned for our convenience \Nto experience unhappiness here, as well?
+Dialogue: 0,0:04:59.77,0:05:06.49,Default,WOLFF,0000,0000,0000,,Are the methods of His Holiness—\Nof all of us from Hellsehen truly right?
+Dialogue: 0,0:05:07.20,0:05:08.32,Default,YSHA,0000,0000,0000,,Wolff...
+Dialogue: 0,0:05:37.85,0:05:41.40,Default,SENSEI,0000,0000,0000,,You contributed this time.
+Dialogue: 0,0:05:41.40,0:05:44.61,Default,SENSEI,0000,0000,0000,,You should be confident in yourself, Melos.
+Dialogue: 0,0:05:56.54,0:05:59.54,Default,SENSEI,0000,0000,0000,,Don't let it get you down, Melos.
+Dialogue: 0,0:05:59.54,0:06:05.42,Default,SENSEI,0000,0000,0000,,Sometimes your efforts are never rewarded, \Nno matter how much you chase the one you love.
+Dialogue: 0,0:06:05.88,0:06:08.18,Default,SENSEI,0000,0000,0000,,Ow, ow, ow.
+Dialogue: 0,0:06:26.03,0:06:27.49,Default,SENSEI,0000,0000,0000,,Sacchan?
+Dialogue: 0,0:06:32.70,0:06:34.66,Default,SACCHAN,0000,0000,0000,,It's good to see you again...
+Dialogue: 0,0:06:44.42,0:06:45.71,Default,SACCHAN,0000,0000,0000,,Sensei.
+Dialogue: 0,0:06:47.92,0:06:49.38,Default,SENSEI,0000,0000,0000,,Sacchan...
+Dialogue: 0,0:06:52.14,0:06:56.56,Default,SENSEI,0000,0000,0000,,So you came to this world, too.
+Dialogue: 0,0:06:57.10,0:06:59.23,Default,SENSEI,0000,0000,0000,,I'm glad you're all right.
+Dialogue: 0,0:07:00.27,0:07:02.60,Default,SENSEI,0000,0000,0000,,I have so much to tell you.
+Dialogue: 0,0:07:04.73,0:07:07.23,Default,SENSEI,0000,0000,0000,,But first...
+Dialogue: 0,0:07:11.70,0:07:13.57,Default,SENSEI,0000,0000,0000,,Let's commit suicide together.
+Dialogue: 0,0:07:17.12,0:07:20.79,Default,SENSEI,0000,0000,0000,,Surely we can't fail if we \Njump from this height.
+Dialogue: 0,0:07:21.83,0:07:24.25,Default,SENSEI,0000,0000,0000,,Come with me, Sacchan.
+Dialogue: 0,0:07:30.13,0:07:35.80,Default,SACCHAN,0000,0000,0000,,You've changed quite a bit \Nsince the last time I saw you.
+Dialogue: 0,0:07:36.43,0:07:38.81,Default,SACCHAN,0000,0000,0000,,Now there's light in your eyes.
+Dialogue: 0,0:07:38.81,0:07:41.77,Default,SACCHAN,0000,0000,0000,,You seem lively somehow.
+Dialogue: 0,0:07:42.73,0:07:46.36,Default,SACCHAN,0000,0000,0000,,You're not the Sensei I know.
+Dialogue: 0,0:07:46.65,0:07:49.99,Default,SENSEI,0000,0000,0000,,Sacchan, I haven't changed.
+Dialogue: 0,0:07:49.99,0:07:52.78,Default,SENSEI,0000,0000,0000,,I've been wandering around like \Na sewer rat, just like I always—
+Dialogue: 0,0:07:52.78,0:07:53.95,Default,TAMA,0000,0000,0000,,Sensei!
+Dialogue: 0,0:07:55.24,0:07:57.45,Default,TAMA,0000,0000,0000,,Melos came rushing to get us.
+Dialogue: 0,0:07:57.45,0:07:59.12,Default,TAMA,0000,0000,0000,,Did something happen?
+Dialogue: 0,0:07:59.12,0:08:00.45,Default,SENSEI,0000,0000,0000,,You...
+Dialogue: 0,0:08:05.04,0:08:10.05,Default,SACCHAN,0000,0000,0000,,I see you found something better \Nthan death in this world.
+Dialogue: 0,0:08:12.13,0:08:18.06,Default,SACCHAN,0000,0000,0000,,I can't be with you anymore.
+Dialogue: 0,0:08:20.54,0:08:22.52,Default,SENSEI,0000,0000,0000,,N-No, wait! Sacchan!
+Dialogue: 0,0:08:23.35,0:08:24.40,Default,TAMA,0000,0000,0000,,Sacchan?
+Dialogue: 0,0:08:25.40,0:08:28.44,Default,ANNETTE,0000,0000,0000,,So that's Sensei's...
+Dialogue: 0,0:08:31.07,0:08:32.40,Default,SENSEI,0000,0000,0000,,Sacchan...
+Dialogue: 0,0:08:44.32,0:08:47.40,Default,ANNETE,0000,0000,0000,,Thank you for the wonderful gifts.
+Dialogue: 0,0:08:47.92,0:08:51.55,Default,TAMA,0000,0000,0000,,You're the one who made \Nour equipment, right?
+Dialogue: 0,0:08:51.92,0:08:54.88,Default-Top,TAMA,0000,0000,0000,,It's so easy to use. I love it.
+Dialogue: 0,0:08:53.09,0:08:54.84,Location-boxed,SIGN,0000,0000,0000,,{\fad(1,450)\pos(152,269)}Blacksmiths' Guild\NGuildmaster -  Rodos
+Dialogue: 0,0:08:56.14,0:08:59.72,Default,RODOS,0000,0000,0000,,Oh, yeah? Take good care of it.
+Dialogue: 0,0:08:59.72,0:09:03.02,Default,TAMA,0000,0000,0000,,Come on, Sensei. Thank him for your coffin.
+Dialogue: 0,0:09:07.81,0:09:09.48,Default,SENSEI,0000,0000,0000,,You've got the wrong idea, Sacchan.
+Dialogue: 0,0:09:09.48,0:09:12.09,Default,SENSEI,0000,0000,0000,,I'm not lively at all. You've got it all wrong.
+Dialogue: 0,0:09:10.48,0:09:12.09,Default,ANNETTE,0000,0000,0000,,S-Sensei?
+Dialogue: 0,0:09:12.09,0:09:14.74,Default,SENSEI,0000,0000,0000,,You've got it all wrong, Sacchan. \NI'm not lively at all.
+Dialogue: 0,0:09:14.74,0:09:17.45,Default,SENSEI,0000,0000,0000,,You've got it all wrong, Sacchan... \NYou've got it all wrong...
+Dialogue: 0,0:09:19.74,0:09:22.24,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(484,238)}Sensei used infinite\NCalmotin (Infinite).
+Dialogue: 0,0:09:22.24,0:09:23.45,Menu-7-words-white,SIGN,0000,0000,0000,,{\bord2\fs13\pos(520,228)}Item was not\Nconsumed\Ndue to infinite\Nquantity.
+Dialogue: 0,0:09:23.45,0:09:25.08,Menu-7-words-white,SIGN,0000,0000,0000,,{\bord2\fs13\pos(508,219)}Item was not\Nconsumed\Ndue to infinite\Nquantity.
+Dialogue: 0,0:09:25.08,0:09:27.88,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(446,204)}Sensei used infinite\NCalmotin (Infinite).
+Dialogue: 0,0:09:27.88,0:09:30.75,Menu-7-words-white,SIGN,0000,0000,0000,,{\bord2\fs13\pos(484,195)}Item was not\Nconsumed\Ndue to infinite\Nquantity.
+Dialogue: 0,0:09:30.75,0:09:33.84,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(418,177)}Sensei used infinite\NCalmotin (Infinite).
+Dialogue: 0,0:09:34.59,0:09:35.92,Default,ANNETTE,0000,0000,0000,,Sensei!
+Dialogue: 0,0:09:35.92,0:09:38.26,Default,TAMA,0000,0000,0000,,Annette, heal him! Heal him!
+Dialogue: 0,0:09:38.59,0:09:39.55,Default,NIR,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:09:39.55,0:09:42.51,Default,NIR,0000,0000,0000,,Mister, could you take a look at this sword?
+Dialogue: 0,0:09:42.81,0:09:45.23,Default,NIR,0000,0000,0000,,Apparently, it was my dad's.
+Dialogue: 0,0:09:45.23,0:09:49.52,Default,NIR,0000,0000,0000,,It shattered a Fallen Angel's sword even \Nthough I'm not particularly strong.
+Dialogue: 0,0:09:49.52,0:09:51.77,Default,NIR,0000,0000,0000,,There's something up with it.
+Dialogue: 0,0:09:54.03,0:09:55.07,Default,NIR,0000,0000,0000,,Mister?
+Dialogue: 0,0:09:57.20,0:10:00.99,Default,RODOS,0000,0000,0000,,This sword is too great for you.
+Dialogue: 0,0:10:03.74,0:10:08.37,Default,RODOS,0000,0000,0000,,But you can someday become a \Nwarrior worthy of this sword.
+Dialogue: 0,0:10:09.33,0:10:10.67,Default,NIR,0000,0000,0000,,Mister...
+Dialogue: 0,0:10:15.67,0:10:19.22,Default,RODOS,0000,0000,0000,,Its power is still an unruly \Nhorse in need of adjustment.
+Dialogue: 0,0:10:19.47,0:10:22.18,Default,RODOS,0000,0000,0000,,If you're not careful, it'll kill you.
+Dialogue: 0,0:10:22.18,0:10:27.43,Default,SENSEI,0000,0000,0000,,Tonight I shall die. \NI ride so that it will kill me.
+Dialogue: 0,0:10:30.44,0:10:32.02,Default,SENSEI,0000,0000,0000,,Goodbye!
+Dialogue: 0,0:10:34.32,0:10:36.07,Default,ANNETTE,0000,0000,0000,,S-Sensei...
+Dialogue: 0,0:10:36.07,0:10:37.49,Default,NIR,0000,0000,0000,,He's gone.
+Dialogue: 0,0:10:37.49,0:10:41.07,Default,TAMA,0000,0000,0000,,Come on! Don't just stand there! Let's go!
+Dialogue: 0,0:10:41.07,0:10:42.41,Default,ANNETTE,0000,0000,0000,,R-Right!
+Dialogue: 0,0:10:43.33,0:10:44.58,Default,NIR,0000,0000,0000,,Toru!
+Dialogue: 0,0:10:45.33,0:10:47.00,Default,NIR,0000,0000,0000,,Thanks for everything!
+Dialogue: 0,0:10:47.91,0:10:54.00,Default,TORU,0000,0000,0000,,Sure thing! Take care, all of you!
+Dialogue: 0,0:10:57.26,0:11:01.15,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(800,200)}No Longer Allowed in Another World
+Dialogue: 0,0:10:57.77,0:11:01.15,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,200)\pos(350,239)}Tonight I Shall\NDie, I Ride\NSo That It\NWill Kill Me
+Dialogue: 0,0:11:01.15,0:11:01.98,Eyecatch-small,SIGN,0000,0000,0000,,{\fad(700,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)}Tonight I Shall\NDie, I Ride\NSo That It\NWill Kill Me
+Dialogue: 0,0:11:01.15,0:11:02.02,Eyecatch-No,TITLE,0000,0000,0000,,{\fad(600,1)\c&HF4FF3F&\3c&HB87D26&\3a&H23&}No Longer Allowed in Another World
+Dialogue: 0,0:11:01.98,0:11:02.02,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 297 152 l 353 187 331 199 331 214 348 222 362 208 367 196 352 187 293 151 406 156 416 244 289 246)}Tonight I Shall\NDie, I Ride\NSo That It\NWill Kill Me
+Dialogue: 0,0:11:02.02,0:11:02.06,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 512 17 438 82 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:02.02,0:11:02.06,Eyecatch-small,SIGN,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\pos(350,239)\clip(m 300 151 l 348 178 316 196 321 229 362 239 376 212 367 196 356 184 347 179 301 149 411 156 416 244 289 246)}Tonight I Shall\NDie, I Ride\NSo That It\NWill Kill Me
+Dialogue: 0,0:11:02.07,0:11:02.11,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(m 107 17 l 471 18 438 82 412 82 365 24 306 29 287 78 107 74)}No Longer Allowed in Another World
+Dialogue: 0,0:11:02.11,0:11:02.19,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(120,13,264,66)}No Longer Allowed in Another World
+Dialogue: 0,0:11:02.19,0:11:02.23,Eyecatch-No,TITLE,0000,0000,0000,,{\c&HF4FF3F&\3c&HB87D26&\3a&H23&\clip(102,5,222,72)}No Longer Allowed in Another World
+Dialogue: 0,0:11:10.28,0:11:14.84,Default,TUXEDO,0000,0000,0000,,You're normally so melancholy, \Nbut today you seem happy.
+Dialogue: 0,0:11:15.24,0:11:17.78,Default,TUXEDO,0000,0000,0000,,Will it perhaps snow tomorrow?
+Dialogue: 0,0:11:28.10,0:11:29.56,Default,TUXEDO,0000,0000,0000,,Good grief.
+Dialogue: 0,0:11:30.68,0:11:33.31,Default,TUXEDO,0000,0000,0000,,You're in a good mood, as well.
+Dialogue: 0,0:11:36.23,0:11:39.82,Default,TUXEDO,0000,0000,0000,,There were seven of us, \Nand now we are only five.
+Dialogue: 0,0:11:39.82,0:11:42.32,Default,TUXEDO,0000,0000,0000,,What am I to do with you people?
+Dialogue: 0,0:11:42.32,0:11:47.37,Default,SACCHAN,0000,0000,0000,,All you do is idly stay cooped up in \Nhere watching the rest of the world.
+Dialogue: 0,0:11:47.37,0:11:50.54,Default,SACCHAN,0000,0000,0000,,A slothful man like you is in no place to talk.
+Dialogue: 0,0:11:52.62,0:11:54.67,Default,TUXEDO,0000,0000,0000,,I can't disagree with that.
+Dialogue: 0,0:11:54.67,0:12:02.38,Default,TUXEDO,0000,0000,0000,,So, how was your reunion with our \Nenemy—no, with the man you loved?
+Dialogue: 0,0:12:02.80,0:12:07.35,Default,SACCHAN,0000,0000,0000,,He does indeed have the power \Nto change this world.
+Dialogue: 0,0:12:07.68,0:12:10.31,Default,SACCHAN,0000,0000,0000,,He's as wonderful as ever.
+Dialogue: 0,0:12:11.35,0:12:15.77,Default,SACCHAN,0000,0000,0000,,That's what makes him worthy of me.
+Dialogue: 0,0:12:20.52,0:12:24.15,Default,TUXEDO,0000,0000,0000,,I'd expect no less from our prideful queen.
+Dialogue: 0,0:12:27.70,0:12:29.11,Default,TAMA,0000,0000,0000,,Oh, damn it!
+Dialogue: 0,0:12:29.49,0:12:31.29,Default,TAMA,0000,0000,0000,,We totally lost him!
+Dialogue: 0,0:12:31.29,0:12:33.30,Default,TAMA,0000,0000,0000,,How is that thing so fast, anyway?!
+Dialogue: 0,0:12:33.30,0:12:37.79,Default,ANNETTE,0000,0000,0000,,We've become separated from Sensei and \Ndon't even know our current location.
+Dialogue: 0,0:12:37.79,0:12:40.49,Default,ANNETTE,0000,0000,0000,,I'm such a failure.
+Dialogue: 0,0:12:40.49,0:12:42.55,Default,VILLAGER,0000,0000,0000,,Are you lost?
+Dialogue: 0,0:12:42.84,0:12:44.67,Default,VILLAGER,0000,0000,0000,,This is the village of Held.
+Dialogue: 0,0:12:44.67,0:12:47.18,Default,VILLAGER,0000,0000,0000,,It was the hero's last stop.
+Dialogue: 0,0:12:47.18,0:12:50.55,Default,VILLAGER,0000,0000,0000,,It's said that after relieving \Nhis exhaustion in this village,
+Dialogue: 0,0:12:50.55,0:12:52.95,Default,VILLAGER,0000,0000,0000,,the hero went to the Dark Lord's castle.
+Dialogue: 0,0:12:52.95,0:12:54.14,Default,ALL,0000,0000,0000,,Huh.
+Dialogue: 0,0:12:54.46,0:12:59.15,Default,VILLAGER,0000,0000,0000,,And this is the village's famous statue \Nof the hero fighting the Dark Lord.
+Dialogue: 0,0:12:59.15,0:13:02.19,Default,TAMA,0000,0000,0000,,But it looks like he's running \Naway as fast as he can.
+Dialogue: 0,0:13:02.19,0:13:03.47,Default,VILLAGER,0000,0000,0000,,Well, he's not!
+Dialogue: 0,0:13:03.80,0:13:08.16,Default,VILLAGER,0000,0000,0000,,It was originally a heroic statue \Nof the hero facing a monster.
+Dialogue: 0,0:13:08.45,0:13:13.62,Default,VILLAGER,0000,0000,0000,,But a gloomy-faced man riding an \Nodd vehicle just crashed into it.
+Dialogue: 0,0:13:13.62,0:13:15.66,Default,VILLAGER,0000,0000,0000,,I hope he gets what's coming to him.
+Dialogue: 0,0:13:15.66,0:13:17.41,Italics,ALL/ID,0000,0000,0000,,That's Sensei!
+Dialogue: 0,0:13:17.41,0:13:19.67,Default,ANNETTE,0000,0000,0000,,Let's hurry after him!
+Dialogue: 0,0:13:19.67,0:13:21.25,Default,VILLAGER,0000,0000,0000,,Don't bother.
+Dialogue: 0,0:13:21.25,0:13:24.80,Default,VILLAGER,0000,0000,0000,,He went speeding toward the shrine \Nat the edge of the village.
+Dialogue: 0,0:13:24.80,0:13:28.39,Default,VILLAGER,0000,0000,0000,,That shrine is the only route to Orange.
+Dialogue: 0,0:13:28.39,0:13:30.72,Default,ANNETTE,0000,0000,0000,,You mean {\i1}that{\i0} Orange?
+Dialogue: 0,0:13:31.39,0:13:34.84,Default,ANNETTE,0000,0000,0000,,The forbidden land of Orange \Nwhere the Fairy Queen lives?
+Dialogue: 0,0:13:34.84,0:13:36.89,Default,NIR,0000,0000,0000,,F-Forbidden land?
+Dialogue: 0,0:13:36.89,0:13:38.93,Default,TAMA,0000,0000,0000,,Is Sensei all right?
+Dialogue: 0,0:13:39.31,0:13:41.11,Default,VILLAGER,0000,0000,0000,,Don't worry about him.
+Dialogue: 0,0:13:41.11,0:13:44.23,Default,VILLAGER,0000,0000,0000,,No one can enter Orange without \Npassing the trials first.
+Dialogue: 0,0:13:44.23,0:13:45.78,Default,TAMA,0000,0000,0000,,Trials?
+Dialogue: 0,0:13:47.99,0:13:49.66,Default,DIGNIFIED VOICE,0000,0000,0000,,Adventurer.
+Dialogue: 0,0:13:50.48,0:13:55.53,Default,MYSTERIOUS VOICE,0000,0000,0000,,Do you seek the protection \Nof the Fairy Queen, as well?
+Dialogue: 0,0:13:55.54,0:14:00.75,Default,MYSTERIOUS VOICE,0000,0000,0000,,However, you will not be able to \Npass the trials that lie ahead.
+Dialogue: 0,0:14:01.00,0:14:04.00,Default,MYSTERIOUS VOICE,0000,0000,0000,,Turn back and leave this place.
+Dialogue: 0,0:14:05.38,0:14:07.92,Default,SENSEI,0000,0000,0000,,Don't speak directly into my head.
+Dialogue: 0,0:14:09.55,0:14:11.59,Default,VILLAGER,0000,0000,0000,,First, there's a test of strength.
+Dialogue: 0,0:14:13.01,0:14:15.68,Default,OGRE,0000,0000,0000,,I am the test of strength.
+Dialogue: 0,0:14:15.68,0:14:19.10,Default,OGRE,0000,0000,0000,,If you wish to pass, you must overpower—
+Dialogue: 0,0:14:20.98,0:14:22.65,Default,VILLAGER,0000,0000,0000,,Next, there's a test of intelligence.
+Dialogue: 0,0:14:22.65,0:14:23.86,Default,STONE STATUE,0000,0000,0000,,I am—
+Dialogue: 0,0:14:25.23,0:14:26.90,Default,VILLAGER,0000,0000,0000,,Finally, there's a test of spirit.
+Dialogue: 0,0:14:28.84,0:14:32.74,Default,VILLAGER,0000,0000,0000,,You must pass these three \Ntrials to enter Orange.
+Dialogue: 0,0:14:32.74,0:14:34.74,Default,NIR,0000,0000,0000,,It's not forbidden for nothing.
+Dialogue: 0,0:14:35.12,0:14:38.62,Default,VILLAGER,0000,0000,0000,,Until now, only the hero passed the trials,\Nreceived the Fairy Queen's blessing,
+Dialogue: 0,0:14:38.62,0:14:42.20,Default,VILLAGER,0000,0000,0000,,and traveled to the Dark Lord's castle.
+Dialogue: 0,0:14:42.20,0:14:46.33,Default,VILLAGER,0000,0000,0000,,If you wait here, that man will be back soon.
+Dialogue: 0,0:14:46.33,0:14:49.80,Default,ANNETTE,0000,0000,0000,,But what if he somehow passes the tests?
+Dialogue: 0,0:14:49.80,0:14:51.34,Default,NIR,0000,0000,0000,,You think Sensei can?
+Dialogue: 0,0:14:51.34,0:14:53.05,Default,BOTH,0000,0000,0000,,No way!
+Dialogue: 0,0:14:59.43,0:15:02.06,Default,SENSEI,0000,0000,0000,,It's awfully smoky.
+Dialogue: 0,0:15:05.36,0:15:06.27,Default,SENSEI,0000,0000,0000,,Oh?
+Dialogue: 0,0:15:18.16,0:15:19.45,Default,OBERIS,0000,0000,0000,,Well, well.
+Dialogue: 0,0:15:20.00,0:15:24.08,Default,OBERIS,0000,0000,0000,,You're the second human to visit this place.
+Dialogue: 0,0:15:26.29,0:15:28.84,Default,SENSEI,0000,0000,0000,,Is this Paradise?
+Dialogue: 0,0:15:29.46,0:15:33.22,Default,SENSEI,0000,0000,0000,,I see. I finally died this time.
+Dialogue: 0,0:15:33.93,0:15:37.05,Default,ELULU,0000,0000,0000,,This is Orange, land of the Fairy Queen.
+Dialogue: 0,0:15:37.05,0:15:38.93,Default-Top,SOLULU,0000,0000,0000,,Bow your head, adventurer.
+Dialogue: 0,0:15:38.27,0:15:40.52,Location-boxed,SIGN,0000,0000,0000,,{\fad(334,1)\c&H70CCFF&\3c&H640BB9&\pos(131,275)}Fairy Twins \N\h\h\hSolulu\h\h\h
+Dialogue: 0,0:15:38.27,0:15:40.52,Location-boxed,SIGN,0000,0000,0000,,{\fad(334,1)\c&H70CCFF&\3c&H640BB9&\pos(509,276)}Fairy Twins \N\h\h\h\hElulu\h\h\h\h
+Dialogue: 0,0:15:38.93,0:15:40.52,Default-Top,SOLULU,0000,0000,0000,,You're in the presence of the queen.
+Dialogue: 0,0:15:43.48,0:15:45.69,Default,SOLULU,0000,0000,0000,,How long are you going sit \Non the queen's breast?
+Dialogue: 0,0:15:45.69,0:15:47.23,Default,SOLULU,0000,0000,0000,,Get down from there!
+Dialogue: 0,0:15:48.94,0:15:50.07,Default,SENSEI,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:15:50.86,0:15:52.19,Default,SOLULU,0000,0000,0000,,I'll kill you!
+Dialogue: 0,0:15:52.90,0:15:56.12,Default,OBERIS,0000,0000,0000,,Hold, Elulu and Solulu.
+Dialogue: 0,0:15:56.95,0:15:59.74,Default,OBERIS,0000,0000,0000,,I am Oberis the Fairy Queen.
+Dialogue: 0,0:15:59.74,0:16:04.58,Default,OBERIS,0000,0000,0000,,I grant my protection to \Nthose who reach this place.
+Dialogue: 0,0:16:04.81,0:16:08.54,Default-Top,OBERIS,0000,0000,0000,,We fairies desire peace in this world.
+Dialogue: 0,0:16:08.34,0:16:13.80,Location-boxed,SIGN,0000,0000,0000,,{\pos(153,268)\c&H70CCFF&\3c&H640BB9&}Fairy Queen
+Dialogue: 1,0:16:08.34,0:16:13.80,Location-boxed,SIGN,0000,0000,0000,,{\pos(151,286)\c&H70CCFF&\3c&H640BB9&}\h\h\h\h\h\h\h\h\h\h\hOberis\h\h\h\h\h\h\h\h\h\h\h
+Dialogue: 0,0:16:08.54,0:16:13.80,Default-Top,OBERIS,0000,0000,0000,,Your duty is to accept my protection \Nand fulfill that wish.
+Dialogue: 0,0:16:14.55,0:16:17.64,Default,OBERIS,0000,0000,0000,,Finally, chosen one, \NI have one question for you.
+Dialogue: 0,0:16:17.64,0:16:21.27,Default,OBERIS,0000,0000,0000,,Which is needed to save the world?
+Dialogue: 0,0:16:21.27,0:16:25.47,Default,OBERIS,0000,0000,0000,,Is it trust in others, or absolute power?
+Dialogue: 0,0:16:26.06,0:16:28.40,Default-Top,OBERIS,0000,0000,0000,,Now choose.
+Dialogue: 0,0:16:28.23,0:16:32.76,Menu-7-BOX,SIGN,0000,0000,0000,,{\fad(1,150)\p1\pos(459,264)}m 0 0 l 130 0 130 45 0 45
+Dialogue: 1,0:16:28.23,0:16:32.76,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(1,150)\pos(464,271)}A. "Trust in others."\NB. "Absolute power."
+Dialogue: 0,0:16:32.57,0:16:37.20,Default-Top,SENSEI,0000,0000,0000,,The one I trusted left me, \Nso now I really want to die.
+Dialogue: 0,0:16:32.76,0:16:41.16,Menu-7-BOX,SIGN C,0000,0000,0000,,{\fad(150,1)\p1\pos(459,264)}m 0 0 l 130 0 130 58 0 58
+Dialogue: 1,0:16:32.76,0:16:41.16,Menu-7-words-white,SIGN C,0000,0000,0000,,{\fad(150,1)\pos(464,271)}C. "The one I trusted \Nleft me, so now \NI really want to die."
+Dialogue: 0,0:16:37.20,0:16:40.24,Default-Top,SOLULU,0000,0000,0000,,Hey! You're a human chosen \Nby the Fairy Queen!
+Dialogue: 0,0:16:40.24,0:16:41.16,Default-Top,SOLULU,0000,0000,0000,,Take this seriously!
+Dialogue: 0,0:16:41.49,0:16:46.25,Default,SENSEI,0000,0000,0000,,Good grief. The people of this \Nworld sure do love choices.
+Dialogue: 0,0:16:46.62,0:16:49.71,Default,SENSEI,0000,0000,0000,,It was only briefly that\NI thought I died this time.
+Dialogue: 0,0:16:49.71,0:16:52.21,Default,SENSEI,0000,0000,0000,,I'm being asked to save the world again?
+Dialogue: 0,0:16:52.21,0:16:55.17,Default,SENSEI,0000,0000,0000,,Enough jokes. I've had enough.
+Dialogue: 0,0:16:55.17,0:16:55.88,Default,SOLULU,0000,0000,0000,,What?!
+Dialogue: 0,0:16:56.13,0:17:02.09,Default,SENSEI,0000,0000,0000,,Now that I've lost my soulmate, Sacchan, \Nworld peace doesn't matter to me.
+Dialogue: 0,0:17:02.60,0:17:05.89,Default,SENSEI,0000,0000,0000,,Let those who are suffering suffer \Nand those who will fall fall.
+Dialogue: 0,0:17:06.89,0:17:09.23,Default,SENSEI,0000,0000,0000,,It's none of my business.
+Dialogue: 0,0:17:09.69,0:17:11.90,Default,SOLULU,0000,0000,0000,,Wh-What's wrong with this man?
+Dialogue: 0,0:17:11.90,0:17:13.69,Default,SOLULU,0000,0000,0000,,Is he out of his mind?
+Dialogue: 0,0:17:14.15,0:17:18.45,Default,ELULU,0000,0000,0000,,It seems we were wrong about this man.
+Dialogue: 0,0:17:18.45,0:17:21.08,Default,OBERIS,0000,0000,0000,,I'm not so certain.
+Dialogue: 0,0:17:21.74,0:17:25.37,Default,OBERIS,0000,0000,0000,,He has Esche's protection.
+Dialogue: 0,0:17:25.37,0:17:28.33,Default,SOLULU,0000,0000,0000,,What? Esche, the spirit of the World Tree?
+Dialogue: 0,0:17:28.79,0:17:31.79,Italics,OBERIS/ID,0000,0000,0000,,Esche is exceptionally sincere and earnest.
+Dialogue: 0,0:17:32.21,0:17:35.76,Italics,OBERIS/ID,0000,0000,0000,,Why did she choose this man?
+Dialogue: 0,0:17:36.67,0:17:39.64,Default,OBERIS,0000,0000,0000,,What blessing did Esche grant you?
+Dialogue: 0,0:17:39.64,0:17:41.05,Default,SENSEI,0000,0000,0000,,Esche-kun, eh?
+Dialogue: 0,0:17:41.34,0:17:44.81,Default,SENSEI,0000,0000,0000,,She made these pills infinite.
+Dialogue: 0,0:17:44.81,0:17:46.73,Italics,OBERIS/ID,0000,0000,0000,,Why, Esche?
+Dialogue: 0,0:17:47.60,0:17:49.19,Default,SENSEI,0000,0000,0000,,Would you like some?
+Dialogue: 0,0:17:49.19,0:17:51.57,Default,SOLULU,0000,0000,0000,,Stop scattering those strange \Nthings on the queen's chest!
+Dialogue: 0,0:17:51.57,0:17:52.94,Default,SOLULU,0000,0000,0000,,I'll kill you!
+Dialogue: 0,0:17:52.94,0:17:53.61,Default,SENSEI,0000,0000,0000,,Thank you.
+Dialogue: 0,0:17:53.61,0:17:54.82,Default,SOLULU,0000,0000,0000,,Are you invincible or something?!
+Dialogue: 0,0:17:54.82,0:17:58.07,Default,SOLULU,0000,0000,0000,,My queen, we should send this \Ngood-for-nothing back right away!
+Dialogue: 0,0:17:58.40,0:18:00.95,Default,OBERIS,0000,0000,0000,,Heed me, Elulu and Solulu.
+Dialogue: 0,0:18:01.52,0:18:07.04,Default,OBERIS,0000,0000,0000,,A man people called a hero once came to \Nthis land and received my protection,
+Dialogue: 0,0:18:07.04,0:18:12.08,Default,OBERIS,0000,0000,0000,,but he failed to bring peace to this world.
+Dialogue: 0,0:18:12.74,0:18:17.95,Default,OBERIS,0000,0000,0000,,And now, Zauberberg has fallen \Ninto even greater chaos.
+Dialogue: 0,0:18:18.26,0:18:22.91,Default,OBERIS,0000,0000,0000,,The elves in the north call themselves \N"Hellsehen" and observe the world.
+Dialogue: 0,0:18:23.26,0:18:27.56,Default,OBERIS,0000,0000,0000,,Seven fallen humans defeated \Nthe ruler of dragonkind.
+Dialogue: 0,0:18:28.85,0:18:32.98,Default,OBERIS,0000,0000,0000,,Now countless Other Worlders \Nhave entered the mix,
+Dialogue: 0,0:18:32.98,0:18:36.19,Default,OBERIS,0000,0000,0000,,blurring the line between good and evil.
+Dialogue: 0,0:18:36.82,0:18:41.78,Default,OBERIS,0000,0000,0000,,There's nothing those with righteous \Nhearts who make only righteous choices
+Dialogue: 0,0:18:41.78,0:18:44.66,Default,OBERIS,0000,0000,0000,,can do about this anymore.
+Dialogue: 0,0:18:45.78,0:18:47.49,Default,ELULU,0000,0000,0000,,Queen Oberis...
+Dialogue: 0,0:18:47.95,0:18:54.92,Default,OBERIS,0000,0000,0000,,I believe that it wasn't a mistake \Nthat this man came to this land.
+Dialogue: 0,0:18:55.71,0:18:59.88,Default,OBERIS,0000,0000,0000,,It was the world that led him here.
+Dialogue: 0,0:19:09.14,0:19:10.77,Default,OBERIS,0000,0000,0000,,Adventurer.
+Dialogue: 0,0:19:11.27,0:19:16.98,Default,OBERIS,0000,0000,0000,,You and your soulmate will be reunited \Nat the end of your journey.
+Dialogue: 0,0:19:17.69,0:19:20.95,Default,OBERIS,0000,0000,0000,,I will not ask you to save the world.
+Dialogue: 0,0:19:21.40,0:19:25.41,Default,OBERIS,0000,0000,0000,,Instead, live a while longer \Nand continue your journey.
+Dialogue: 0,0:19:26.20,0:19:28.99,Default,OBERIS,0000,0000,0000,,That must be what the world wants.
+Dialogue: 0,0:19:30.25,0:19:32.67,Default,SENSEI,0000,0000,0000,,Reunited, huh?
+Dialogue: 0,0:19:33.62,0:19:39.84,Default,SENSEI,0000,0000,0000,,That's no consolation, but you're \Nattempting to cheer me up, aren't you?
+Dialogue: 0,0:19:40.21,0:19:42.63,Default,SENSEI,0000,0000,0000,,Thank you, giant lady.
+Dialogue: 0,0:19:43.01,0:19:45.35,Default,SENSEI,0000,0000,0000,,You are a very kind woman.
+Dialogue: 0,0:19:46.30,0:19:47.54,Default,OBERIS,0000,0000,0000,,How impudent.
+Dialogue: 0,0:19:47.93,0:19:50.68,Default,OBERIS,0000,0000,0000,,Here is your parting gift.
+Dialogue: 0,0:19:51.43,0:19:54.73,Default,OBERIS,0000,0000,0000,,Blow this whistle when you \Nare faced with trouble.
+Dialogue: 0,0:19:55.15,0:19:57.94,Default-Top,OBERIS,0000,0000,0000,,The fairies shall grant you our strength.
+Dialogue: 0,0:19:55.73,0:19:57.94,Menu-7-BOX,SIGN,0000,0000,0000,,{\p1\pos(299,249)}m 0 0 l 112 0 112 58 0 58
+Dialogue: 1,0:19:55.73,0:19:57.94,Menu-7-words-white,SIGN,0000,0000,0000,,{\pos(305,254)}Sensei acquired \Nthe Fairy Queen's \NWhistle.
+Dialogue: 0,0:19:58.32,0:20:01.60,Default,OBERIS,0000,0000,0000,,Farewell, mysterious adventurer.
+Dialogue: 0,0:20:04.91,0:20:08.37,Default,SOLULU,0000,0000,0000,,Honestly. What a strange man, Elulu.
+Dialogue: 0,0:20:08.37,0:20:10.95,Default,ELULU,0000,0000,0000,,Indeed, Sister Solulu.
+Dialogue: 0,0:20:10.95,0:20:12.45,Default,SOLULU,0000,0000,0000,,And you, my queen.
+Dialogue: 0,0:20:12.82,0:20:15.25,Default,SOLULU,0000,0000,0000,,How could you offer him our strength?
+Dialogue: 0,0:20:16.83,0:20:18.79,Default,SOLULU,0000,0000,0000,,What are you laughing about?
+Dialogue: 0,0:20:21.63,0:20:26.18,Default,TAMA,0000,0000,0000,,Calm down, Annette. \NHe'll come back eventually.
+Dialogue: 0,0:20:27.05,0:20:29.26,Default,NIR,0000,0000,0000,,And then what?
+Dialogue: 0,0:20:30.06,0:20:35.64,Default,NIR,0000,0000,0000,,Will Sensei continue traveling now that the \Nperson he's been looking for rejected him?
+Dialogue: 0,0:20:35.92,0:20:37.23,Default,TAMA,0000,0000,0000,,Good point.
+Dialogue: 0,0:20:37.23,0:20:38.73,Default,ANNETTE,0000,0000,0000,,I refuse!
+Dialogue: 0,0:20:38.73,0:20:41.98,Default,ANNETTE,0000,0000,0000,,Our journey can't end here!
+Dialogue: 0,0:20:41.98,0:20:43.98,Default,ANNETTE,0000,0000,0000,,After all, I care deeply for—
+Dialogue: 0,0:20:55.04,0:20:57.04,Default,TAMA,0000,0000,0000,,S-Sensei?!
+Dialogue: 0,0:21:03.21,0:21:05.30,Default,SENSEI,0000,0000,0000,,Sorry to make you worry.
+Dialogue: 0,0:21:07.72,0:21:11.73,Default,VILLAGER,0000,0000,0000,,Hold it! What have you done \Nnow?! The hero's statue...
+Dialogue: 0,0:21:11.73,0:21:14.68,Default,VILLAGER,0000,0000,0000,,has taken on its worst form yet!
+Dialogue: 0,0:21:20.61,0:21:23.65,Default,SOLULU,0000,0000,0000,,Huh? What? What is this?
+Dialogue: 0,0:21:21.36,0:21:23.65,Default,ANNETTE,0000,0000,0000,,Wow, a fairy.
+Dialogue: 0,0:21:23.65,0:21:25.03,Default,TAMA,0000,0000,0000,,So cute.
+Dialogue: 0,0:21:25.03,0:21:25.61,Default,SENSEI,0000,0000,0000,,Hello.
+Dialogue: 0,0:21:25.61,0:21:27.11,Default,SOLULU,0000,0000,0000,,You!
+Dialogue: 0,0:21:27.78,0:21:30.49,Default,SENSEI,0000,0000,0000,,Do you think you could fix this statue?
+Dialogue: 0,0:21:30.49,0:21:32.79,Default,SOLULU,0000,0000,0000,,What?! Why would I—
+Dialogue: 0,0:21:35.04,0:21:35.95,Default,SOLULU,0000,0000,0000,,My queen!
+Dialogue: 0,0:21:37.92,0:21:41.17,Default,SOLULU,0000,0000,0000,,When you said the fairies \Nwould lend their strength...
+Dialogue: 0,0:21:41.88,0:21:44.09,Default,OBERIS,0000,0000,0000,,Good luck, Solulu.
+Dialogue: 0,0:21:44.09,0:21:46.13,Default,ELULU,0000,0000,0000,,You can do it, Sister.
+Dialogue: 0,0:21:47.43,0:21:49.26,Default,SOLULU,0000,0000,0000,,No way!
+Dialogue: 0,0:21:48.26,0:21:50.22,Default,SENSEI,0000,0000,0000,,If you please.
+Dialogue: 0,0:21:50.22,0:21:51.05,Default,SOLULU,0000,0000,0000,,Huh?!
+Dialogue: 0,0:21:51.05,0:21:52.55,Default,NIR,0000,0000,0000,,Wait, Sensei!
+Dialogue: 0,0:21:52.55,0:21:54.68,Default,TAMA,0000,0000,0000,,What are we supposed to do about this?
+Dialogue: 0,0:21:56.27,0:21:58.31,Default,SOLULU,0000,0000,0000,,That good-for-nothing!
+Dialogue: 0,0:22:00.21,0:22:06.40,Menu-7-BOX,SIGN,0000,0000,0000,,{\fad(1,1500)\p1\pos(284,249)}m 0 0 l 135 0 135 58 0 58
+Dialogue: 0,0:22:00.21,0:22:06.40,Menu-7-words-white,SIGN,0000,0000,0000,,{\fad(1,1500)\pos(289,254)}Sensei has gained\Nthe ability to summon\NSolulu the Fairy!
+Dialogue: 0,0:22:00.23,0:22:03.90,Default-Top,SOLULU,0000,0000,0000,,I'll kill him!
+Dialogue: 0,0:22:11.82,0:22:14.12,Default,YSHA,0000,0000,0000,,Honestly, that group...
+Dialogue: 0,0:22:14.12,0:22:17.08,Default,YSHA,0000,0000,0000,,I can't believe they left \Nwithout saying goodbye.
+Dialogue: 0,0:22:18.12,0:22:19.67,Default,WOLFF,0000,0000,0000,,Sounds like them.
+Dialogue: 0,0:22:19.67,0:22:23.75,Default,YSHA,0000,0000,0000,,Don't you need to take \Nthat man to see the pope?
+Dialogue: 0,0:22:24.59,0:22:25.46,Default,WOLFF,0000,0000,0000,,It's fine.
+Dialogue: 0,0:22:25.75,0:22:29.55,Default,WOLFF,0000,0000,0000,,It was wrong for us to intervene.
+Dialogue: 0,0:22:34.89,0:22:38.10,Default,POPE,0000,0000,0000,,The world wants something from him.
+Dialogue: 0,0:22:38.77,0:22:43.52,Default,POPE,0000,0000,0000,,Is it peace, or...
+Dialogue: 0,0:22:46.83,0:22:48.61,Default,TUXEDO,0000,0000,0000,,Is it chaos?
+Dialogue: 0,0:22:54.02,0:23:00.23,Default,OBERIS,0000,0000,0000,,Either way, the fate of the world \Nhas been entrusted to them.
+Dialogue: 0,0:23:08.87,0:23:12.94,Default,TAMA,0000,0000,0000,,Sensei! Where are you going?
+Dialogue: 0,0:23:16.56,0:23:18.02,Default,ANNETTE,0000,0000,0000,,Wait for us.
+Dialogue: 0,0:23:18.02,0:23:20.66,Default,NIR,0000,0000,0000,,This one's heavier than the last one.
+Dialogue: 0,0:23:25.19,0:23:26.56,Default,ANNETTE,0000,0000,0000,,Sensei?
+Dialogue: 0,0:23:33.44,0:23:34.60,Default,SENSEI,0000,0000,0000,,Come.
+Dialogue: 0,0:23:36.01,0:23:37.78,Default,SENSEI,0000,0000,0000,,Let's continue our journey.
+
+ 
